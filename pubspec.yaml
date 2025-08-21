@@ -1,0 +1,31 @@
+name: rexx_app
+description: Aplikasi XI RPL 2
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/gallery_placeholder1.png
+    - assets/images/gallery_placeholder2.png
+    - assets/images/gallery_placeholder3.png
+    - assets/images/gallery_placeholder4.png
+    - assets/images/rpl.png
+    - assets/images/gambar.png
